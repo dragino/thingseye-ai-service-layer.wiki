@@ -12,6 +12,8 @@ The Devices page lists all the devices in your Things Eye tenant. It provides tw
 
 ## Train a model using single device
 
+The Select a device section shows 
+
 Under the **Pick a device to train a model from its telemetry keys**,
 * Select the device you want to use to build the machine learning model.
 * Click **Use this device** button.
