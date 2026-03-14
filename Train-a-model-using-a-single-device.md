@@ -47,5 +47,13 @@ Dropdown options:
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/8bfc593a-3c58-4460-848e-d294a3f3cf17" />
 
+### Model settings:
 
+Window:
+The model analyzes data in sequences of number of consecutive time steps (E.g.: 12). For example, if the sampling interval is 5 minutes, each window represents about 60 minutes of data.
+
+Contamination (expected anomaly rate): 
+This value tells the model that about how much of percentage (E.g.: 0.02 (2%)) of the data points may be anomalies. It helps the model decide how sensitive it should be when identifying unusual behavior in the telemetry data.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/a9fe9176-454a-43e7-98d8-af8bc9661c8f" />
 
