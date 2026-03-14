@@ -12,6 +12,8 @@ In this step, you configure the training of the model.
 This section shows all the telemetry keys (e.g., temperature, humidity, CO₂, etc.) produced by the selected device. You can train a model using a single telemetry key or multiple telemetry keys.
 Click one or more telemetry keys to get historical data to train a model.
 
+> You must select at least one telemetry key
+
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/650840bd-714e-4569-b24c-315bc03e843f" />
 
 ### Time range
