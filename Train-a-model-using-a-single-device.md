@@ -21,11 +21,11 @@ Select the time range, from start to end, to filter telemetry keys from the hist
 
 ### Sampling
 
-**Resample:** Select the resample interval
+**Resample:** Select the resample interval from the drop-down list.
 Telemetry data is aligned to fixed intervals (Eg:5-minute) so that values from different timestamps can be analyzed together in a consistent time grid.
 
-Include per-device columns (for debugging):
-When enabled, the dataset also shows the individual values from each device in separate columns, in addition to the final combined signal. This helps verify which device produced which value and identify potential sensor issues.
+**Include per-device columns (for debugging):**
+The default selection is 'No'. When enabled (Yes), the dataset also shows the individual values from each device in separate columns, in addition to the final combined signal. This helps verify which device produced which value and identify potential sensor issues. 
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/cbd73fa5-541b-4e5c-a85d-8d3444566d8b" />
 
