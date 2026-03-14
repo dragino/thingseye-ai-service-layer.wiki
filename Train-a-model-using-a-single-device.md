@@ -29,5 +29,10 @@ The default selection is 'No'. When enabled (Yes), the dataset also shows the in
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/cbd73fa5-541b-4e5c-a85d-8d3444566d8b" />
 
+### Feature set
+You must select at least one feature form the features list. To enable a feature, you have to select at least one telemetry key before that. Features that don’t match your selected telemetry keys are disabled.
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/d4727fca-9f9e-4493-ae05-f1c268262325" />
+
+
 
 
