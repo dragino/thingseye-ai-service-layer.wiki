@@ -17,12 +17,12 @@ Click one or more telemetry keys to get historical data to train a model.
 ### Time range
 Select the time range, from start to end, to filter telemetry keys from the history. The date/time format is MM-DD-YYYY HH:MM. You can use the date/time picker or just type in in the text box to replace the existing values. The End date/time picket shows the current date/time.
 
-<img width="auto" height="137" alt="auto" src="https://github.com/user-attachments/assets/d33d48b3-f390-4c18-9256-414ffe740c9e" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/d33d48b3-f390-4c18-9256-414ffe740c9e" />
 
 ### Sampling
 
-Sampling / Resample (5 minutes):
-Telemetry data is aligned to fixed 5-minute intervals so that values from different timestamps can be analyzed together in a consistent time grid.
+**Resample:** Select the resample interval
+Telemetry data is aligned to fixed intervals (Eg:5-minute) so that values from different timestamps can be analyzed together in a consistent time grid.
 
 Include per-device columns (for debugging):
 When enabled, the dataset also shows the individual values from each device in separate columns, in addition to the final combined signal. This helps verify which device produced which value and identify potential sensor issues.
