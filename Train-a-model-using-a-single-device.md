@@ -69,6 +69,6 @@ Click on the **Train model** button.
 
 Step 3: The ML model
 
-<img width="AUTO" height="381" alt="image" src="https://github.com/user-attachments/assets/e39690ab-8493-4e6a-b423-4aa96cd362fc" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/e39690ab-8493-4e6a-b423-4aa96cd362fc" />
 
 
