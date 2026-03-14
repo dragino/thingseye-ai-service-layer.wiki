@@ -20,79 +20,14 @@ Select the time range, from start to end, to filter telemetry keys from the hist
 <img width="auto" height="137" alt="auto" src="https://github.com/user-attachments/assets/d33d48b3-f390-4c18-9256-414ffe740c9e" />
 
 ### Sampling
-In ThingsBoard, telemetry data usually arrives from devices at irregular times. Your settings control how that raw data is aligned and prepared for analysis or model training. In other words, Sampling means resample.
 
-Resampling means converting telemetry data that arrives at different timestamps into a fixed time interval.
+Sampling / Resample (5 minutes):
+Telemetry data is aligned to fixed 5-minute intervals so that values from different timestamps can be analyzed together in a consistent time grid.
 
-#### 1. Single Device Example
+Include per-device columns (for debugging):
+When enabled, the dataset also shows the individual values from each device in separate columns, in addition to the final combined signal. This helps verify which device produced which value and identify potential sensor issues.
 
-Device A sends temperature and humidity and stored in the Things Eye as follows. Notice the timestamps are irregular.
-
-Time | Device | Temperature | Humidity
--- | -- | -- | --
-10:01 | A | 21.0 | 45
-10:03 | A | 21.3 | 46
-10:07 | A | 21.8 | 44
-10:09 | A | 22.0 | 43
-
-
-**Step 1 — Resample to 5 minutes ,for example**
-
-The system creates a fixed time intervals.
-
-Time
--- |
-10:00 |
-10:05 |
-10:10 |
-
-
-**Step 2 — Fill values for each window**
-
-Values inside each 5-minute window are combined.
-
-**Window 10:00–10:05**
-
-Temperature values:
-21.0
-21.3
-
-Median:
-(21.0 + 21.3) / 2 = 21.15
-
-Humidity values:
-45
-46
-
-Median:
-(45 + 46) / 2 = 45.5
-
-**Window 10:05–10:10**
-
-Temperature values:
-21.8
-22.0
-
-Median:
-21.9
-
-Humidity values:
-44
-43
-
-Median:
-43.5
-
-** Resampled dataset**
-
-Time | temperature | humidity
--- | -- | --
-10:00 | 21.15 | 45.5
-10:05 | 21.9 | 43.5
-10:10 | 21.9 | 43.5
-
-The last value may be forward-filled if no new data arrives
-
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/cbd73fa5-541b-4e5c-a85d-8d3444566d8b" />
 
 
 
