@@ -63,4 +63,7 @@ This value tells the model that about how much of percentage (E.g.: 0.02 (2%)) o
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/e948c9d5-1311-4f8e-b8e4-8e4917d58599" />
 
+Click on the **Train model** button.
+
+<img width="1285" height="344" alt="image" src="https://github.com/user-attachments/assets/0168dccf-1ef8-4d29-bfff-c0ee870432f6" />
 
