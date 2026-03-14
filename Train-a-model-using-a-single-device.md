@@ -59,3 +59,8 @@ This value tells the model that about how much of percentage (E.g.: 0.02 (2%)) o
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/a9fe9176-454a-43e7-98d8-af8bc9661c8f" />
 
+## Step 2: Preview aligned data
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/e948c9d5-1311-4f8e-b8e4-8e4917d58599" />
+
+
