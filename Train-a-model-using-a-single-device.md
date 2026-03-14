@@ -31,6 +31,7 @@ The default selection is 'No'. When enabled (Yes), the dataset also shows the in
 
 ### Feature set
 You must select at least one feature form the features list. To enable a feature, you have to select at least one telemetry key before that. Features that don’t match your selected telemetry keys are disabled.
+
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/d4727fca-9f9e-4493-ae05-f1c268262325" />
 
 ### Rule profile (optional)
@@ -41,7 +42,10 @@ Dropdown options:
 
 - None (no rule flags): No rule-based checks are applied.
 - Tomato v1 (basic safe ranges): Applies simple threshold rules for tomato growing conditions and flags values that fall outside the safe ranges.
+
+> Will add threshold rules (the user can define them through a UI and save in a crop_xxx.json which use for ML model creation) for other crops in the later release.
+
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/8bfc593a-3c58-4460-848e-d294a3f3cf17" />
-- Will add threshold rules (the user can define them through a UI and save in a crop_xxx.json which use for ML model creation) for other crops in the later release.
+
 
 
