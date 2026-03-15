@@ -67,7 +67,11 @@ Click on the **Train model** button.
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/0168dccf-1ef8-4d29-bfff-c0ee870432f6" />
 
+The ML model is being created.
+
 ## Step 3: The ML model
+
+The model has been created and saved to your cloud share
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/e39690ab-8493-4e6a-b423-4aa96cd362fc" />
 
