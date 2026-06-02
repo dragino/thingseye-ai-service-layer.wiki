@@ -4,21 +4,18 @@ The Devices page lists all the devices in your Things Eye tenant.
 
 On the left side bar, click **Devices** menu.
 
-<img width="1914" height="968" alt="image" src="https://github.com/user-attachments/assets/6bbf73c6-16c9-44b8-bf01-2b8a7490e2a6" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/6bbf73c6-16c9-44b8-bf01-2b8a7490e2a6" />
 
 Each device shows its own device information; its current status as **ACTIVE** or **INACTIVE** and whether it is configured or not.
 
-<img width="1505" height="129" alt="image" src="https://github.com/user-attachments/assets/478add16-f4a1-41cf-a93f-f675cb4b05ec" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/478add16-f4a1-41cf-a93f-f675cb4b05ec" />
 
 
-## Train a model using single device
+## Configure an device
 
-The Select a device section shows 
+You should configure a device before using a device to train a ML model. This way you can bind a device to a specific use case (E.g. greenhouse climate anomaly prediction or water motor vibration anomaly detection).
 
-Under the **Pick a device to train a model from its telemetry keys**,
-* Select the device you want to use to build the machine learning model.
-* Click **Use this device** button.
-* You will be navigated to **Train a model with - device name** page.
+* Click **Configure** button.
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/9b6dc594-4e80-4f4c-bec7-fb2dddee3771" />
 
