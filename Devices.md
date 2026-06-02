@@ -1,13 +1,14 @@
 # Devices
 
-> This is the step 2 of machine learning model training wizard
+The Devices page lists all the devices in your Things Eye tenant.
 
-The Devices page lists all the devices in your Things Eye tenant. It provides two options to train a Machine Learning model:
+On the left side bar, click **Devices** menu.
 
-* Using a single device.
-* Using multiple devices
+<img width="1914" height="968" alt="image" src="https://github.com/user-attachments/assets/6bbf73c6-16c9-44b8-bf01-2b8a7490e2a6" />
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/73ed1150-b2fb-4f20-91b3-76a6a73df9e1" />
+Each device shows its own device information; its current status as **ACTIVE** or **INACTIVE** and whether it is configured or not.
+
+<img width="1505" height="129" alt="image" src="https://github.com/user-attachments/assets/478add16-f4a1-41cf-a93f-f675cb4b05ec" />
 
 
 ## Train a model using single device
