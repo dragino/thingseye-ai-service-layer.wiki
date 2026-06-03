@@ -48,6 +48,11 @@ This section shows the telemetry keys receiving from the sensor.
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/b6174fd8-3ea5-4d84-9cfc-349ba31dbcf2" />
 
+After editing the Min / Max / Max sudden change values:
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/ea493c50-b9d4-48b8-86fc-613be5facbf9" />
+
+
 ### 4. Admin options / Advanced configuration
 Normal users do not need this. Enable it only when you want to edit the full configuration JSON directly.
 
