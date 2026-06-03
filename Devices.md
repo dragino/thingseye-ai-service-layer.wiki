@@ -99,3 +99,45 @@ There are two useful buttons:
 * View saved  models: you can view all the saved models for your tenant
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/602a190e-bb21-45bf-a16e-9cb8d099a30b" />
+
+
+## Saved models
+
+This page lists all the models you have trained. The top one is the latest model.
+
+* Click on the **Predict** button to start prediction.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/1de9a03b-6c25-42ed-945b-6a3959b4fb8c" />
+
+
+## Run Prediction
+
+* Time range - Select the prediction time range. The default is 24 hours.
+* Click **Run prediction** button
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/33d587ce-d1ba-43cb-b523-516d3f1f8840" />
+
+
+## Prediction Result
+
+This page shows the prediction results for a specific period of time.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/6b0d0694-8841-4776-b6f3-97283aa50e73" />
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/d563dc9b-a85b-4950-9c5a-0a6dabc4b3db" />
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/1abffa7c-a682-4c1d-ba3a-58afbd22569a" />
+
+
+## Live Prediction
+
+
+Click on the **Live Prediction** button to view the live prediction data for  newly coming telemetry keys. You can start and Stop the live prediction at any time.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/f8790496-2850-46c3-aab0-f8a9121588ef" />
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/15817c1c-1e0a-43a9-a4ae-090ea0f64622" />
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/2a95af2e-9535-4096-92a6-bb2028897f0c" />
+
+
