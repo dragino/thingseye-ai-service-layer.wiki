@@ -19,7 +19,7 @@ Let us select Dragino Temperature and Humidity sensor and we assume this sensor 
 
 * Click **Configure** button.
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/591706a9-a7c3-4a36-9170-797929943ec2" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/474c8ac3-3efb-4ba6-9fa5-b90efb86af32" />
 
 The **Configure** page appears.
 
@@ -55,4 +55,15 @@ After editing the Min / Max / Max sudden change values:
 
 ### 4. Admin options / Advanced configuration
 Normal users do not need this. Enable it only when you want to edit the full configuration JSON directly.
+
+Click **Save configuration and train model button** to continue training a model.
+Or
+Click **Save only** button to save the configurations and train a model later,
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/a6702da1-b5d9-48bd-ad68-dcd6ee821d41" />
+
+
+## Train a model
+
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/6c29674d-861d-4076-96c1-347be86adc2b" />
 
