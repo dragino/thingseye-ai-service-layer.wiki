@@ -31,7 +31,7 @@ Fill the following  fields:
 * Use case: Select **Greenhouse monitoring** from the list.
 * Site timezone: Select the time zone where the device located is.
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/6ba944be-9715-4d63-a9ae-41bb53f73c51" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/55009edf-f6d9-473b-9105-a9b9d74224e1" />
 
 ### 2. Training guidance
 This is an optional step.
@@ -46,12 +46,9 @@ This section shows the telemetry keys receiving from the sensor.
 * Unit: Enter the unit of measurement
 * Min / Max: Configure min and max values related to your use case.
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/b6174fd8-3ea5-4d84-9cfc-349ba31dbcf2" />
-
 After editing the Min / Max / Max sudden change values:
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/ea493c50-b9d4-48b8-86fc-613be5facbf9" />
-
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/503ccd8c-2b50-464a-a06a-ff66d4807de9" />
 
 ### 4. Admin options / Advanced configuration
 Normal users do not need this. Enable it only when you want to edit the full configuration JSON directly.
