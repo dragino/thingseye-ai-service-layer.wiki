@@ -13,11 +13,11 @@ Each device shows its own device information; its current status as **ACTIVE** o
 
 ## Configure an device
 
-You should configure a device before using a device to train a ML model. This way you can bind a device to a specific use case (E.g. greenhouse climate anomaly prediction or water motor vibration anomaly detection).
+You should configure a device before using a device to train a ML model. This way you can bind a device to a specific use case (E.g. greenhouse climate anomaly prediction or water motor vibration anomaly detection). The configuration status of the device is displayed as **Not configured yet** or **Configured**.
 
 * Click **Configure** button.
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/9b6dc594-4e80-4f4c-bec7-fb2dddee3771" />
+<img width="1507" height="119" alt="image" src="https://github.com/user-attachments/assets/591706a9-a7c3-4a36-9170-797929943ec2" />
 
 
 ## Train a model using multiple devices
