@@ -83,3 +83,19 @@ However, in this page you can remove some data which is automatically flagged by
 OK - Good for training
 WARNING - you can remove this record or if you think you can train the model with that record, you can still keep it.
 
+Click on the **Train model with selected rows** button.
+
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/600e5ffa-3e2f-41f3-a57b-c9a7d7ed5f22" />
+
+
+## Training complete page
+
+Once the training is completed the trained model is shown on the **Training complete** page.
+
+There are two useful buttons:
+
+* Train another model: you can train another model using the same device
+* View saved  models: you can view all the saved models for your tenant
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/602a190e-bb21-45bf-a16e-9cb8d099a30b" />
