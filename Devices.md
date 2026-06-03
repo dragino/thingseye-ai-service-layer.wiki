@@ -37,7 +37,7 @@ Fill the following  fields:
 This is an optional step.
 
 ### 3. Telemetry for ML training
-This section shows the telemetry keys receiving from the sensor.
+This section allows you to select the telemetry keys for the training template.
 
 * On the left, Select the check boxes to select the telemetry keys that you want to train the ML model.
 * On the right, select the check boxes to include rule-based anomaly detection in the model for a specific telemetry key. The ML model then uses both ML-based and rule-based anomaly detection for the selected key. We recommend using both.
@@ -48,7 +48,7 @@ This section shows the telemetry keys receiving from the sensor.
 
 After editing the Min / Max / Max sudden change values:
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/503ccd8c-2b50-464a-a06a-ff66d4807de9" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/3a2e20eb-364a-415a-9270-43f279476b21" />
 
 ### 4. Admin options / Advanced configuration
 Normal users do not need this. Enable it only when you want to edit the full configuration JSON directly.
@@ -61,6 +61,6 @@ Click **Save only** button to save the configurations and train a model later,
 
 ## Train a model
 
+In this page you can select what telemetry keys you need to train the ML model. Just select the keys. In this example, we have selected both the Temperature and the Humidity.
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/6c29674d-861d-4076-96c1-347be86adc2b" />
-
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/5bd3acc2-398d-4d87-a686-9c73de9f7862" />
