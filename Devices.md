@@ -33,6 +33,21 @@ Fill the following  fields:
 
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/6ba944be-9715-4d63-a9ae-41bb53f73c51" />
 
+### 2. Training guidance
+This is an optional step.
 
+### 3. Telemetry for ML training
+This section shows the telemetry keys receiving from the sensor.
 
+* On the left, Select the check boxes to select the telemetry keys that you want to train the ML model.
+* On the right, select the check boxes to include rule-based anomaly detection in the model for a specific telemetry key. The ML model then uses both ML-based and rule-based anomaly detection for the selected key. We recommend using both.
+* Sensor value: the name of the key receiving from the sensor. Don't change it. I will make it read only later.
+* Friendly label: you can use a different label here for the telemetry key
+* Unit: Enter the unit of measurement
+* Min / Max: Configure min and max values related to your use case.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/b6174fd8-3ea5-4d84-9cfc-349ba31dbcf2" />
+
+### 4. Admin options / Advanced configuration
+Normal users do not need this. Enable it only when you want to edit the full configuration JSON directly.
 
