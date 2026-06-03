@@ -37,7 +37,7 @@ Fill the following  fields:
 This is an optional step.
 
 ### 3. Telemetry for ML training
-This section allows you to select the telemetry keys for the training template.
+This section allows you to select the telemetry keys for the training template. We will select **Humidity (Hum_SHT)** and **Temperature  (TempC_SHT)**.
 
 * On the left, Select the check boxes to select the telemetry keys that you want to train the ML model.
 * On the right, select the check boxes to include rule-based anomaly detection in the model for a specific telemetry key. The ML model then uses both ML-based and rule-based anomaly detection for the selected key. We recommend using both.
@@ -63,4 +63,23 @@ Click **Save only** button to save the configurations and train a model later,
 
 In this page you can select what telemetry keys you need to train the ML model. Just select the keys. In this example, we have selected both the Temperature and the Humidity.
 
+
 <img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/5bd3acc2-398d-4d87-a686-9c73de9f7862" />
+
+Then select the time range. In this example we have selected a month period. Larger range is better. This will help ML model to learn the data patterns more accurately. 
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/c1db4a48-3f20-4c9d-86f4-9c9a6cbff3d3" />
+
+The click on the **Preview training data** button.
+
+## Preview Training data
+
+This page shows the data ready for training. The system automatically clean the data before showing on this page. So you don't need to worry about and missing data form the sensors.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/d75880e6-2011-4bab-87ec-b0e556027f00" />
+
+However, in this page you can remove some data which is automatically flagged by the AI insight layer as anomaly based one the **Rule profile warnings**. Just de-select the check box to remove the data from training dada set.
+
+OK - Good for training
+WARNING - you can remove this record or if you think you can train the model with that record, you can still keep it.
+
